@@ -1578,3 +1578,46 @@ tbody tr:hover td {
     max-width: 100%;
   }
 }
+
+/* Accepted papers (papers.html) */
+.paper-list {
+  margin: 1.5rem 0 0;
+  padding-left: 1.6rem;
+  max-width: var(--reading);
+}
+.paper {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.paper:last-child {
+  border-bottom: 0;
+}
+.paper-title {
+  display: block;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.35;
+}
+.paper-authors {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+.paper-time {
+  display: block;
+  margin-bottom: 0.15rem;
+  color: var(--teal);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.paper-links {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.82rem;
+}
+.paper-links .sep {
+  margin: 0 0.4rem;
+  color: var(--muted);
+}
